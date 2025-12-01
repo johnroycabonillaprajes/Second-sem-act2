@@ -1,0 +1,29 @@
+
+ h4{
+    color: rgb(241, 71, 71);
+ }
+#haha{
+    color: red;
+}
+.bold{
+    color: rgb(168, 29, 29);
+}
+
+
+
+
+
+
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 100px;
+}
+
+.forimg{
+    width: 300px;
+    height: 300px;
+    border-radius: 300px;
+}
